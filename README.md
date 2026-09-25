@@ -78,6 +78,8 @@ This triad supports full traceability: **requirements → design → decisions**
 
 ## Related Projects
 
+- [MySpec](https://myspec.dev) — Spec discovery engine compiling interactive developer interviews into standardized 4-file specification bundles (`constitution.md`, `requirements.md`, `solution.md`, `tasks.md`) served to AI coding agents via MCP.
+
 * [Markdown Software Requirements Specification (MSRS)](https://github.com/jam01/SRS-Template)
 * [Markdown Architecture Decision Records (MADR)](https://adr.github.io/madr/)
 
