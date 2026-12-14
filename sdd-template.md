@@ -71,13 +71,14 @@ Prepared by {{author}}
 ### 1.5 Document Overview
 💬 _Brief guide to the structure of the SDD so readers can quickly find what they need._
 
+
 ➥ Summarize what each major section covers (Design, Decisions, Appendixes), note any document conventions, and mention how updates and revision history are managed.
 
 💡 Tips:
 - Keep to 3–5 sentences focusing on navigation and conventions.
 
 ## 2. Design Overview
-💬 _Describes the nature and approach of the system architecture and design._
+💬 _Provides a high-level overview of the fundamental characteristics of the system architecture and the strategies, principles, and methods guiding its design._
 
 ### 2.1 Stakeholder Concerns
 💬 _Defines key stakeholders and their design-related interests._
